@@ -1,6 +1,6 @@
 # Website Goals 
 
-Intended Audience:
+### Intended Audience:
 
 - **Artists and Creatives**: Both seasoned artists and those new to the scene, looking to explore or expand their creative boundaries with AI.
 - **Tech Enthusiasts**: Individuals fascinated by the intersection of technology and art, keen on understanding and using AI for artistic creation.
