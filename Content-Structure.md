@@ -36,6 +36,9 @@
 ### Page Templates
 
 User Dashboard - Custom User Dashboard Template 
+
 Gallery - Gallery Template
+
 Weekly Challenges -  Weekly Challenges Template 
+
 Gallery of Submissions -  Gallery of Submissions
