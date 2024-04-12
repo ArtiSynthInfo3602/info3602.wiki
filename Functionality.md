@@ -34,3 +34,17 @@ This query retrieves all posts of the 'weekly_challenges' type, where the 'chall
 ```
 
 This query retrieves up to 5 posts of the 'artwork_submissions' type, ordered by their publication date in descending order (newest first).
+
+3.
+
+```
+ $activity_args = array(
+                            'author' => $current_user->ID,
+                            'posts_per_page' => 10,
+                            'post_status' => 'any'
+                        );
+                        $activity_query = new WP_Query($activity_args);
+
+```
+
+This query retrieves up to 10 posts authored by the current user, regardless of their status.
