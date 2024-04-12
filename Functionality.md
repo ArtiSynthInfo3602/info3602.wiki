@@ -48,3 +48,13 @@ This query retrieves up to 5 posts of the 'artwork_submissions' type, ordered by
 ```
 
 This query retrieves up to 10 posts authored by the current user, regardless of their status.
+
+
+
+# Our User Roles
+
+- Viewer: just an observer of everything on the website.
+
+- Artist: A verified artist who can post content, weekly challenges, comment and rate others post.
+
+-Moderator: Verify no out of context posts are made.
