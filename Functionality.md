@@ -50,6 +50,63 @@ This query retrieves up to 5 posts of the 'artwork_submissions' type, ordered by
 This query retrieves up to 10 posts authored by the current user, regardless of their status.
 
 
+4.
+
+```
+$args = array(
+        'post_type' => 'artists',
+        'posts_per_page' => 1,
+        'orderby' => 'rand',
+    );
+    $query = new WP_Query($args);
+
+    if ($query->have_posts()) {
+        while ($query->have_posts()) {
+            $query->the_post();
+            echo '<div class="featured-artist">';
+            the_post_thumbnail();
+            echo '<h3>' . get_the_title() . '</h3>';
+            the_content();
+            echo '</div>';
+        }
+    } else {
+        echo '<p>No artists found.</p>';
+```
+This Query is intended to work as a short code to display artist.
+
+5.
+
+```
+
+$category_posts_count = array();
+$categories = get_categories();
+foreach ($categories as $category) {
+    $category_posts_count[$category->name] = count(get_posts(array(
+        'author'        => $current_user->ID,
+        'category'      => $category->term_id,
+        'posts_per_page'=> -1
+    )));
+}
+
+```
+This query allows users (logged in) to view post by category on the dashboard.
+
+6.
+
+```
+
+$active_posts_args = array(
+    'author'         => $current_user->ID,
+    'orderby'        => 'comment_count',
+    'order'          => 'DESC',
+    'posts_per_page' => 5
+);
+$active_posts_query = new WP_Query($active_posts_args);
+
+```
+This query allows users (logged in) to view most active post by comments.
+
+
 
 # Our User Roles
 
