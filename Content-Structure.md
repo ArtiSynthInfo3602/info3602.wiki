@@ -26,6 +26,7 @@
 		    - A submission form to contact us 
 		    - About ArtiSyth page
 		    - Support Page 
+                    - Verificaiton
 
 ### Content Types
 
