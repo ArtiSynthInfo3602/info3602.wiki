@@ -21,3 +21,16 @@ $args = array(
 );
 ```
 This query retrieves all posts of the 'weekly_challenges' type, where the 'challenge_theme' custom field matches the current week's theme, and the posts are published within the last 7 days.
+
+2. 
+```
+ $args = array(
+        'post_type' => 'artwork_submissions',
+        'posts_per_page' => 5,
+        'orderby' => 'date',
+        'order' => 'DESC',
+    );
+    $query = new WP_Query($args);
+```
+
+This query retrieves up to 5 posts of the 'artwork_submissions' type, ordered by their publication date in descending order (newest first).
