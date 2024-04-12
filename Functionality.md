@@ -57,4 +57,4 @@ This query retrieves up to 10 posts authored by the current user, regardless of 
 
 - Artist: A verified artist who can post content, weekly challenges, comment and rate others post.
 
--Moderator: Verify no out of context posts are made.
+- Moderator: Verify no out of context posts are made.
