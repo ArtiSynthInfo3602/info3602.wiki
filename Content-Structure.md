@@ -30,7 +30,9 @@
 ### Content Types
 
 **Artwork Submissions**: Images or gifs of AI-generated art, including artist credits and descriptions.
+
 **Articles & Guides**: Written content providing insights into AI art creation, tutorials, and industry news.
+
 **Community Content**: User-generated content, such as forum discussions, comments on artwork, and participation in challenges.
 
 ### Page Templates
