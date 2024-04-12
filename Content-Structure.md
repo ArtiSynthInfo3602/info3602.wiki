@@ -1,5 +1,5 @@
 # Content Structure
-### 1. Site Map
+### Site Map
 - **Home Page**
     - Featured AI Posts
 -  **Gallery** 
